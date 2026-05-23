@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo *)",
+      "Bash(gh api *)",
+      "Bash(notebooklm --version)",
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "Skill(notebooklm)",
+      "WebSearch",
+      "WebFetch(domain:www.youtube.com)",
+      "WebFetch(domain:galaxy.ai)",
+      "Bash(Remove-Item *)",
+      "Bash(winget install *)",
+      "Bash(bash --version)",
+      "Bash(where bash *)",
+      "Skill(write-a-skill)",
+      "WebFetch(domain:www.aihero.dev)",
+      "Bash(npm --version)",
+      "Bash(npm install *)"
+    ]
+  }
+}
