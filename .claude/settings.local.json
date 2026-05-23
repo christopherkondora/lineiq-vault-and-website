@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\lineiq\\\\files\" -Recurse)",
+      "Bash(Select-Object FullName, Length)",
+      "Bash(git mv *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
